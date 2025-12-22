@@ -1,0 +1,20 @@
+# Default training configuration
+
+defaults:
+  - data: default
+  - model: lstm
+  - _self_
+
+seed: 42
+
+# MLflow tracking
+mlflow:
+  tracking_uri: "http://127.0.0.1:8080"
+  experiment_name: "stock_price_prediction"
+
+# Paths
+paths:
+  data_dir: "data"
+  models_dir: "models"
+  plots_dir: "plots"
+

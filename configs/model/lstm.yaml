@@ -1,0 +1,26 @@
+# LSTM model configuration
+
+name: "lstm"
+
+# Architecture
+input_size: 1
+hidden_size: 64
+num_layers: 2
+dropout: 0.2
+output_size: 1
+
+# Training
+batch_size: 32
+learning_rate: 0.001
+max_epochs: 100
+optimizer: "adam"
+
+# Loss function
+loss_fn: "mse"
+
+# Early stopping
+early_stopping:
+  patience: 10
+  monitor: "val_loss"
+  mode: "min"
+
