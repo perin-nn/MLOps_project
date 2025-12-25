@@ -1,7 +1,7 @@
 # Data configuration
 
 dataset_name: "stock-market-dataset"
-ticker: "AAPL"  # Apple stock by default
+ticker: "AAPL" # Apple stock by default
 
 # Data split ratios
 train_ratio: 0.7
@@ -9,11 +9,10 @@ val_ratio: 0.15
 test_ratio: 0.15
 
 # Preprocessing
-sequence_length: 60  # Use 60 days to predict next day
+sequence_length: 60 # Use 60 days to predict next day
 feature_columns:
   - "Close"
 
 # Normalization
 normalize: true
-normalization_method: "minmax"  # or "standard"
-
+normalization_method: "minmax" # or "standard"

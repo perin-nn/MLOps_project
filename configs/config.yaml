@@ -17,4 +17,3 @@ paths:
   data_dir: "data"
   models_dir: "models"
   plots_dir: "plots"
-

@@ -86,9 +86,6 @@ ipython_config.py
 # pipenv
 Pipfile.lock
 
-# poetry
-poetry.lock
-
 # pdm
 .pdm.toml
 
@@ -162,14 +159,32 @@ Thumbs.db
 *.trt
 *.engine
 
+# Triton models
+/triton_models/
+
 # MLflow
 mlruns/
 mlartifacts/
 
+# MLflow
+mlruns/
+mlflow.db
+*.db
+
+# Predictions and output files
+predictions.csv
+*.csv.dvc
+
+# Assignment and documentation files (local only)
+homeworks_mlops_mipt_25f.md
+Prein_Dmitry_MLOps_project_description.md
+*_description.md
+*.db
+
 # DVC
 .dvc/cache
 
-# Plots - игнорируем содержимое, но оставляем директорию
+# Plots - игнорируем содержимое, оставляем только структуру
 plots/*
 !plots/README.md
 
@@ -177,7 +192,6 @@ plots/*
 outputs/
 multirun/
 
-# Документация курса (не коммитим)
+# Документация курса
 homeworks_mlops_mipt_25f.md
-Преин Дмитрий MLOps project description prein.ds@phystech.edu.md
-
+Prein_Dmitry_MLOps_project_description.md

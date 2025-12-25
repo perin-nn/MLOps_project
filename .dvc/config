@@ -1,4 +1,2 @@
-/cache
-/tmp
-/run-cache
-
+[core]
+    autostage = true
